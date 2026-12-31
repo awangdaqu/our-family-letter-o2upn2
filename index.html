@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7e9ae">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="description" content="桑珠一岁生日，送给最爱的妈妈">
+  <meta name="description" content="桑宝一岁生日，送给最爱的妈妈">
   <title>我一岁了｜送给妈妈</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23fff6d8'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%238fb487'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23fffef8'%3E1%3C/text%3E%3C/svg%3E">
   <style>
@@ -49,6 +49,7 @@
     }
 
     button { font: inherit; }
+    picture { display: contents; }
 
     .ambient {
       position: fixed;
@@ -1024,7 +1025,7 @@
 
   <main class="stage">
     <header class="intro">
-      <p class="eyebrow">桑珠的第一个生日</p>
+      <p class="eyebrow">桑宝的第一个生日</p>
       <h1>我一岁了</h1>
       <p class="subtitle">这份小小的周岁礼物，送给最爱的妈妈</p>
     </header>
@@ -1036,45 +1037,51 @@
           <div class="balloon balloon-two" aria-hidden="true"><span class="balloon-line"></span></div>
           <div class="balloon balloon-three" aria-hidden="true"><span class="balloon-line"></span></div>
 
-          <div class="age-card" aria-label="桑珠一岁生日纪念卡">
+          <div class="age-card" aria-label="桑宝一岁生日纪念卡">
             <p class="age-card-kicker">Happy 1st Birthday</p>
             <div class="big-age-wrap" aria-hidden="true">
               <span class="big-age">1</span>
               <span class="age-unit">岁</span>
             </div>
-            <p class="age-card-note">桑珠的周岁纪念</p>
+            <p class="age-card-note">桑宝的周岁纪念</p>
           </div>
         </div>
 
         <button class="open-button" id="openLetter" type="button">打开给妈妈的信</button>
-        <p class="hint">来自桑珠、宗巴和爸爸</p>
+        <p class="hint">来自桑宝、姐姐和爸爸</p>
       </div>
 
       <article class="letter" id="letter" aria-labelledby="letterTitle">
         <header class="letter-hero">
           <div class="letter-intro">
-            <span class="letter-bubble">桑珠想对你们说</span>
+            <span class="letter-bubble">桑宝想对你们说</span>
             <h2 id="letterTitle">亲爱的<br>爸爸妈妈</h2>
           </div>
           <div class="letter-cartoon-wrap">
-            <img class="letter-cartoon" src="assets/cartoon-cheer.png" alt="戴着黄色针织帽、穿着黑色羽绒服的卡通桑珠">
+            <picture>
+              <source srcset="assets/cartoon-cheer.webp" type="image/webp">
+              <img class="letter-cartoon" src="assets/cartoon-cheer.png" alt="戴着黄色针织帽、穿着黑色羽绒服的卡通桑宝" loading="lazy" decoding="async">
+            </picture>
           </div>
         </header>
 
         <figure class="family-portrait-card">
           <div class="family-portrait-head">
             <strong>我们的一家四口</strong>
-            <span>爸爸 · 妈妈 · 姐姐宗巴 · 桑珠</span>
+            <span>爸爸 · 妈妈 · 姐姐 · 桑宝</span>
           </div>
-          <img src="assets/family-portrait.png" alt="爸爸、妈妈、姐姐宗巴和桑珠的一家四口卡通合影">
-          <figcaption>爸爸、妈妈、姐姐宗巴，还有一岁的桑珠</figcaption>
+          <picture>
+            <source srcset="assets/family-portrait.webp" type="image/webp">
+            <img src="assets/family-portrait.png" alt="爸爸、妈妈、姐姐和桑宝的一家四口卡通合影" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>爸爸、妈妈、姐姐，还有一岁的桑宝</figcaption>
         </figure>
 
         <div class="letter-copy">
-          <p><span class="opening-line">我是桑珠，今天我一岁啦！</span></p>
+          <p><span class="opening-line">我是桑宝，今天我一岁啦！</span></p>
           <p>谢谢妈妈，每一天抱着我、哄我睡觉，把最温柔的耐心都给了我。</p>
           <p>谢谢爸爸，用大大的肩膀保护我，也保护姐姐和妈妈。</p>
-          <p>谢谢姐姐宗巴，陪我笑、陪我闹，做我最爱的姐姐。</p>
+          <p>谢谢姐姐，陪我笑、陪我闹，做我最爱的姐姐。</p>
         </div>
 
         <div class="music-card" id="musicCard">
@@ -1087,7 +1094,8 @@
             <span id="musicIcon" aria-hidden="true">▶</span>
             <span id="musicLabel">播放</span>
           </button>
-          <audio id="memoryMusic" loop preload="metadata">
+          <audio id="memoryMusic" loop preload="none">
+            <source src="assets/our-lullaby.mp3" type="audio/mpeg">
             <source src="assets/our-lullaby.wav" type="audio/wav">
           </audio>
         </div>
@@ -1102,7 +1110,10 @@
           <ol class="growth-timeline">
             <li class="growth-step">
               <div class="growth-art sage">
-                <img src="assets/story-birth.png" alt="妈妈抱着刚出生的桑珠">
+                <picture>
+                  <source srcset="assets/story-birth.webp" type="image/webp">
+                  <img src="assets/story-birth.png" alt="妈妈抱着刚出生的桑宝" loading="lazy" decoding="async">
+                </picture>
               </div>
               <div class="growth-copy">
                 <span class="step-time">一年前</span>
@@ -1112,7 +1123,10 @@
             </li>
             <li class="growth-step">
               <div class="growth-art butter">
-                <img src="assets/story-sit-eat.png" alt="坐着吃小饼干的桑珠">
+                <picture>
+                  <source srcset="assets/story-sit-eat.webp" type="image/webp">
+                  <img src="assets/story-sit-eat.png" alt="坐着吃小饼干的桑宝" loading="lazy" decoding="async">
+                </picture>
               </div>
               <div class="growth-copy">
                 <span class="step-time">这一年</span>
@@ -1122,7 +1136,10 @@
             </li>
             <li class="growth-step">
               <div class="growth-art sky">
-                <img src="assets/story-walk.png" alt="扶着站起来、准备学走路的桑珠">
+                <picture>
+                  <source srcset="assets/story-walk.webp" type="image/webp">
+                  <img src="assets/story-walk.png" alt="扶着站起来、准备学走路的桑宝" loading="lazy" decoding="async">
+                </picture>
               </div>
               <div class="growth-copy">
                 <span class="step-time">现在</span>
@@ -1134,46 +1151,55 @@
         </section>
 
         <div class="letter-copy letter-copy-ending">
-          <p class="thanks-highlight">从桑珠来到这个家的那一刻起，<strong>我们从此变成了一家四口。</strong></p>
+          <p class="thanks-highlight">从桑宝来到这个家的那一刻起，<strong>我们从此变成了一家四口。</strong></p>
           <p>我会慢慢长大，也会一直爱你们。</p>
         </div>
 
-        <div class="cartoon-strip" aria-label="桑珠的卡通小贴纸">
+        <div class="cartoon-strip" aria-label="桑宝的卡通小贴纸">
           <figure class="cartoon-sticker">
             <span class="sticker-circle sage">
-              <img src="assets/cartoon-curious.png" alt="好奇的卡通桑珠">
+              <picture>
+                <source srcset="assets/cartoon-curious.webp" type="image/webp">
+                <img src="assets/cartoon-curious.png" alt="好奇的卡通桑宝" loading="lazy" decoding="async">
+              </picture>
             </span>
             <figcaption>小好奇</figcaption>
           </figure>
           <figure class="cartoon-sticker">
             <span class="sticker-circle butter">
-              <img src="assets/cartoon-eat.png" alt="拿着小饼干的卡通桑珠">
+              <picture>
+                <source srcset="assets/cartoon-eat.webp" type="image/webp">
+                <img src="assets/cartoon-eat.png" alt="拿着小饼干的卡通桑宝" loading="lazy" decoding="async">
+              </picture>
             </span>
             <figcaption>小吃货</figcaption>
           </figure>
           <figure class="cartoon-sticker">
             <span class="sticker-circle sky square">
-              <img src="assets/cartoon-mom-baby.png" alt="卡通妈妈抱着桑珠">
+              <picture>
+                <source srcset="assets/cartoon-mom-baby.webp" type="image/webp">
+                <img src="assets/cartoon-mom-baby.png" alt="卡通妈妈抱着桑宝" loading="lazy" decoding="async">
+              </picture>
             </span>
             <figcaption>妈妈抱抱</figcaption>
           </figure>
         </div>
 
         <div class="family-row" aria-label="生日徽章">
-          <span class="family-badge"><b class="badge-number">1</b><span>桑珠 · 一岁</span></span>
-          <span class="family-badge two"><b class="badge-number">6</b><span>宗巴 · 六岁</span></span>
+          <span class="family-badge"><b class="badge-number">1</b><span>桑宝 · 一岁</span></span>
+          <span class="family-badge two"><b class="badge-number">6</b><span>姐姐 · 六岁</span></span>
         </div>
 
         <p class="signature">
-          <span>爱你们的桑珠</span>
-          <span class="signature-note">姐姐宗巴帮忙写下</span>
+          <span>爱你们的桑宝</span>
+          <span class="signature-note">姐姐帮忙写下</span>
         </p>
-        <button class="again-button" id="closeLetter" type="button">把桑珠的心意收好</button>
+        <button class="again-button" id="closeLetter" type="button">把桑宝的心意收好</button>
       </article>
     </section>
 
     <footer class="page-footer">
-      <span>桑珠的第一个生日 · 谢谢爸爸妈妈</span>
+      <span>桑宝的第一个生日 · 谢谢爸爸妈妈</span>
       <time datetime="2026-12-30">2026年12月30日</time>
     </footer>
   </main>
@@ -1238,6 +1264,12 @@
         experience.classList.add('is-open');
         celebrate();
         window.setTimeout(() => {
+          if (memoryMusic.readyState === 0) {
+            memoryMusic.preload = 'auto';
+            memoryMusic.load();
+          }
+        }, reducedMotion ? 50 : 700);
+        window.setTimeout(() => {
           letterTitle.setAttribute('tabindex', '-1');
           letterTitle.focus({ preventScroll: true });
         }, reducedMotion ? 0 : 420);
@@ -1284,6 +1316,12 @@
         musicIcon.textContent = '♪';
         musicLabel.textContent = '暂不可用';
       });
+
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
     })();
   </script>
 </body>
