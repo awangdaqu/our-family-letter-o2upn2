@@ -569,6 +569,259 @@
       letter-spacing: 0.04em;
     }
 
+    .family-portrait-card {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 23px;
+      padding: 10px 10px 13px;
+      border: 1px solid rgba(83, 118, 93, 0.28);
+      border-radius: 28px;
+      background: linear-gradient(135deg, rgba(251, 242, 208, 0.82), rgba(220, 232, 215, 0.72));
+      box-shadow: 0 12px 28px rgba(48, 89, 72, 0.10);
+    }
+
+    .family-portrait-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 10px;
+      padding: 3px 7px 10px;
+    }
+
+    .family-portrait-head strong {
+      color: var(--forest);
+      font-family: "Songti SC", "STSong", serif;
+      font-size: clamp(20px, 5.2vw, 24px);
+      letter-spacing: 0.05em;
+    }
+
+    .family-portrait-head span {
+      color: var(--sage-deep);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .family-portrait-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 3px solid rgba(255, 255, 255, 0.90);
+      border-radius: 21px;
+      box-shadow: 0 8px 20px rgba(48, 89, 72, 0.10);
+    }
+
+    .family-portrait-card figcaption {
+      margin: 11px 4px 0;
+      color: var(--forest);
+      font-size: 13px;
+      font-weight: 650;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .music-card {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 54px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 12px;
+      margin: 2px 0 23px;
+      padding: 13px 14px;
+      border: 1px solid rgba(83, 118, 93, 0.30);
+      border-radius: 25px;
+      background: linear-gradient(135deg, rgba(220, 232, 215, 0.94), rgba(251, 242, 208, 0.82));
+      box-shadow: 0 9px 22px rgba(48, 89, 72, 0.09);
+    }
+
+    .music-disc {
+      position: relative;
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      color: #fffef8;
+      font-family: Georgia, serif;
+      font-size: 23px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 50% 50%, #f7e7aa 0 14%, #245347 15% 25%, #315f52 26% 100%);
+      box-shadow: 0 8px 18px rgba(36, 83, 71, 0.18), inset 0 0 0 3px rgba(255, 255, 255, 0.17);
+    }
+
+    .music-disc::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px dashed rgba(255, 255, 255, 0.30);
+      border-radius: 50%;
+    }
+
+    .music-card.is-playing .music-disc {
+      animation: music-spin 6s linear infinite;
+    }
+
+    .music-info {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .music-kicker {
+      color: var(--forest);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+
+    .music-info strong {
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 1.45;
+      font-weight: 650;
+    }
+
+    .music-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 9px 12px;
+      color: #fffef8;
+      font-size: 13px;
+      font-weight: 700;
+      border: 0;
+      border-radius: 999px;
+      background: var(--forest);
+      box-shadow: 0 7px 15px rgba(36, 83, 71, 0.20);
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .music-toggle:active { transform: translateY(1px) scale(0.98); }
+    .music-toggle:focus-visible { outline: 3px solid rgba(83, 118, 93, 0.34); outline-offset: 3px; }
+
+    .growth-story {
+      position: relative;
+      z-index: 1;
+      margin: 25px 0 20px;
+      padding: 20px 14px 15px;
+      border: 1px solid rgba(83, 118, 93, 0.28);
+      border-radius: 29px;
+      background:
+        radial-gradient(circle at 95% 4%, rgba(247, 231, 170, 0.65), rgba(247, 231, 170, 0) 28%),
+        linear-gradient(180deg, rgba(240, 246, 234, 0.86), rgba(255, 254, 248, 0.94));
+    }
+
+    .story-heading {
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .story-kicker {
+      display: inline-block;
+      padding: 5px 12px;
+      color: #fffef8;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      border-radius: 999px;
+      background: var(--forest);
+    }
+
+    .story-heading h3 {
+      margin: 10px 0 7px;
+      color: var(--forest);
+      font-family: "Songti SC", "STSong", serif;
+      font-size: clamp(22px, 5.8vw, 28px);
+      line-height: 1.4;
+      letter-spacing: 0.04em;
+    }
+
+    .story-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .growth-timeline {
+      display: grid;
+      gap: 11px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .growth-step {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 11px;
+      border: 1px solid rgba(116, 154, 126, 0.28);
+      border-radius: 23px;
+      background: rgba(255, 254, 248, 0.90);
+      box-shadow: 0 6px 15px rgba(48, 89, 72, 0.06);
+    }
+
+    .growth-art {
+      width: 120px;
+      height: 120px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 120px;
+      overflow: hidden;
+      border: 3px solid rgba(255, 255, 255, 0.86);
+      border-radius: 27px;
+      box-shadow: 0 7px 16px rgba(48, 89, 72, 0.11);
+    }
+
+    .growth-art.sage { background: var(--sage-soft); }
+    .growth-art.butter { background: var(--butter-soft); }
+    .growth-art.sky { background: var(--sky-soft); }
+
+    .growth-art img {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .growth-copy { min-width: 0; }
+
+    .step-time {
+      display: inline-block;
+      padding: 3px 8px;
+      color: var(--forest);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      border-radius: 999px;
+      background: rgba(220, 232, 215, 0.88);
+    }
+
+    .growth-step:nth-child(2) .step-time { background: rgba(251, 242, 208, 0.95); }
+    .growth-step:nth-child(3) .step-time { background: rgba(219, 239, 242, 0.92); }
+
+    .growth-step h4 {
+      margin: 6px 0 5px;
+      color: var(--forest);
+      font-size: clamp(15px, 4vw, 17px);
+      line-height: 1.45;
+    }
+
+    .growth-step p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 13px;
+      line-height: 1.72;
+    }
+
+    .letter-copy-ending { margin-top: 21px; }
+
     .family-row {
       position: relative;
       z-index: 1;
@@ -649,10 +902,26 @@
     .page-footer {
       margin-top: auto;
       padding-top: 34px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 9px;
       color: rgba(36, 83, 71, 0.67);
       font-size: 13px;
       letter-spacing: 0.16em;
       text-align: center;
+    }
+
+    .page-footer time {
+      padding: 5px 13px;
+      color: var(--forest);
+      font-size: 12px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.12em;
+      border: 1px solid rgba(83, 118, 93, 0.24);
+      border-radius: 999px;
+      background: rgba(255, 254, 248, 0.58);
     }
 
     .confetti-piece {
@@ -699,6 +968,10 @@
       100% { opacity: 1; transform: translateY(0) scale(1); }
     }
 
+    @keyframes music-spin {
+      to { transform: rotate(360deg); }
+    }
+
     @keyframes burst {
       0% { opacity: 0; transform: translate(-50%, -50%) scale(0.35) rotate(0); }
       20% { opacity: 0.95; }
@@ -721,6 +994,12 @@
       .sticker-circle { width: 70px; height: 70px; }
       .sticker-circle img { width: 78px; }
       .sticker-circle.square img { width: 69px; }
+      .music-card { grid-template-columns: 52px minmax(0, 1fr); gap: 10px; }
+      .music-toggle { grid-column: 1 / -1; width: 100%; }
+      .growth-story { padding-left: 10px; padding-right: 10px; }
+      .growth-step { gap: 9px; padding: 9px; }
+      .growth-art { width: 92px; height: 92px; flex-basis: 92px; border-radius: 22px; }
+      .growth-step p { font-size: 12.5px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -782,11 +1061,79 @@
           </div>
         </header>
 
+        <figure class="family-portrait-card">
+          <div class="family-portrait-head">
+            <strong>我们的一家四口</strong>
+            <span>爸爸 · 妈妈 · 姐姐宗巴 · 桑珠</span>
+          </div>
+          <img src="assets/family-portrait.png" alt="爸爸、妈妈、姐姐宗巴和桑珠的一家四口卡通合影">
+          <figcaption>爸爸、妈妈、姐姐宗巴，还有一岁的桑珠</figcaption>
+        </figure>
+
         <div class="letter-copy">
           <p><span class="opening-line">我是桑珠，今天我一岁啦！</span></p>
           <p>谢谢妈妈，每一天抱着我、哄我睡觉，把最温柔的耐心都给了我。</p>
-          <p>谢谢爸爸，用大大的肩膀保护我，也保护哥哥和妈妈。</p>
-          <p>谢谢哥哥宗巴，陪我笑、陪我闹，做我最好的哥哥。</p>
+          <p>谢谢爸爸，用大大的肩膀保护我，也保护姐姐和妈妈。</p>
+          <p>谢谢姐姐宗巴，陪我笑、陪我闹，做我最爱的姐姐。</p>
+        </div>
+
+        <div class="music-card" id="musicCard">
+          <div class="music-disc" aria-hidden="true"><span>♪</span></div>
+          <div class="music-info">
+            <span class="music-kicker">我记得 · 成长小旋律</span>
+            <strong>一段轻柔的原创纯音乐，陪伴我们一家四口</strong>
+          </div>
+          <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="播放成长小旋律">
+            <span id="musicIcon" aria-hidden="true">▶</span>
+            <span id="musicLabel">播放</span>
+          </button>
+          <audio id="memoryMusic" loop preload="metadata">
+            <source src="assets/our-lullaby.wav" type="audio/wav">
+          </audio>
+        </div>
+
+        <section class="growth-story" aria-labelledby="growthTitle">
+          <div class="story-heading">
+            <span class="story-kicker">我记得</span>
+            <h3 id="growthTitle">从一年前，到今天</h3>
+            <p>妈妈把我从一个软软的小宝宝，一点点养到会坐、会吃，快要会走。</p>
+          </div>
+
+          <ol class="growth-timeline">
+            <li class="growth-step">
+              <div class="growth-art sage">
+                <img src="assets/story-birth.png" alt="妈妈抱着刚出生的桑珠">
+              </div>
+              <div class="growth-copy">
+                <span class="step-time">一年前</span>
+                <h4>我来到这个世界</h4>
+                <p>我记得，那一天我第一次哭着来到你们身边，是妈妈把我轻轻抱进了怀里。</p>
+              </div>
+            </li>
+            <li class="growth-step">
+              <div class="growth-art butter">
+                <img src="assets/story-sit-eat.png" alt="坐着吃小饼干的桑珠">
+              </div>
+              <div class="growth-copy">
+                <span class="step-time">这一年</span>
+                <h4>妈妈一点点把我养大</h4>
+                <p>我记得无数个抱着我的夜晚，也记得你耐心地陪我抬头、翻身、坐稳，把小手伸向小饼干。</p>
+              </div>
+            </li>
+            <li class="growth-step">
+              <div class="growth-art sky">
+                <img src="assets/story-walk.png" alt="扶着站起来、准备学走路的桑珠">
+              </div>
+              <div class="growth-copy">
+                <span class="step-time">现在</span>
+                <h4>我能吃、能坐，也快要会走啦</h4>
+                <p>现在的我已经能自己坐稳、自己吃小饼干，还能扶着站起来，摇摇晃晃地准备迈出第一步。</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <div class="letter-copy letter-copy-ending">
           <p class="thanks-highlight">从桑珠来到这个家的那一刻起，<strong>我们从此变成了一家四口。</strong></p>
           <p>我会慢慢长大，也会一直爱你们。</p>
         </div>
@@ -819,13 +1166,16 @@
 
         <p class="signature">
           <span>爱你们的桑珠</span>
-          <span class="signature-note">哥哥宗巴帮忙写下</span>
+          <span class="signature-note">姐姐宗巴帮忙写下</span>
         </p>
         <button class="again-button" id="closeLetter" type="button">把桑珠的心意收好</button>
       </article>
     </section>
 
-    <footer class="page-footer">桑珠的第一个生日 · 谢谢爸爸妈妈</footer>
+    <footer class="page-footer">
+      <span>桑珠的第一个生日 · 谢谢爸爸妈妈</span>
+      <time datetime="2026-12-30">2026年12月30日</time>
+    </footer>
   </main>
 
   <noscript>
@@ -842,6 +1192,11 @@
       const openButton = document.getElementById('openLetter');
       const closeButton = document.getElementById('closeLetter');
       const letterTitle = document.getElementById('letterTitle');
+      const musicCard = document.getElementById('musicCard');
+      const musicToggle = document.getElementById('musicToggle');
+      const musicIcon = document.getElementById('musicIcon');
+      const musicLabel = document.getElementById('musicLabel');
+      const memoryMusic = document.getElementById('memoryMusic');
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       body.classList.add('js-ready');
@@ -888,7 +1243,31 @@
         }, reducedMotion ? 0 : 420);
       }
 
+      function setMusicState(isPlaying) {
+        musicCard.classList.toggle('is-playing', isPlaying);
+        musicToggle.setAttribute('aria-pressed', String(isPlaying));
+        musicToggle.setAttribute('aria-label', isPlaying ? '暂停成长小旋律' : '播放成长小旋律');
+        musicIcon.textContent = isPlaying ? 'Ⅱ' : '▶';
+        musicLabel.textContent = isPlaying ? '暂停' : '播放';
+      }
+
+      async function toggleMusic() {
+        if (!memoryMusic.paused) {
+          memoryMusic.pause();
+          return;
+        }
+        try {
+          await memoryMusic.play();
+        } catch (error) {
+          musicCard.classList.remove('is-playing');
+          musicToggle.setAttribute('aria-pressed', 'false');
+          musicIcon.textContent = '♪';
+          musicLabel.textContent = '请再试一次';
+        }
+      }
+
       function closeLetter() {
+        memoryMusic.pause();
         experience.classList.remove('is-open');
         window.setTimeout(() => {
           openButton.focus({ preventScroll: true });
@@ -898,6 +1277,13 @@
 
       openButton.addEventListener('click', openLetter);
       closeButton.addEventListener('click', closeLetter);
+      musicToggle.addEventListener('click', toggleMusic);
+      memoryMusic.addEventListener('play', () => setMusicState(true));
+      memoryMusic.addEventListener('pause', () => setMusicState(false));
+      memoryMusic.addEventListener('error', () => {
+        musicIcon.textContent = '♪';
+        musicLabel.textContent = '暂不可用';
+      });
     })();
   </script>
 </body>
